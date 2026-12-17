@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/3.6.3/workbox-sw.js");
 
 importScripts(
-  "/NarcoCalc/precache-manifest.74dc8b04efb566dc7ee04ab185b5148f.js"
+  "/NarcoCalc/precache-manifest.bc8c16cde08e06889017319242014c23.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "narcocalc"});
