@@ -1,5 +1,9 @@
 // vue.config.js
 
+// Einzige Quelle der Versionsnummer: "version" in package.json.
+// Vue CLI setzt VUE_APP_* aus process.env zur Bauzeit in den Client-Code ein.
+process.env.VUE_APP_VERSION = require("./package.json").version;
+
 module.exports = {
 	pwa: {
 		appleMobileWebAppCapable: "yes",

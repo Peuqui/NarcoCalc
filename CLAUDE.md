@@ -68,8 +68,11 @@ yarn add <package-name>
    - Manifest and icons in `public/`
    - HTTPS enabled in development
 
+### Version
+The single source of the version number is `version` in `package.json` (currently 2.1.0). `vue.config.js` injects it at build time as `VUE_APP_VERSION`; it is shown in the navigation bar (desktop and mobile) and logged to the console at startup. Never write a version literal anywhere else. Keep `package-lock.json` in sync.
+
 ### Testing & Quality
-Currently no test suite is configured. Use `yarn lint` to check code quality with ESLint.
+No test framework is configured. `npm test` runs `tests/version.test.js` (plain Node, checks the single version source). Use `yarn lint` to check code quality with ESLint.
 
 ### Production Deployment
 The app is deployed to GitHub Pages at https://peuqui.github.io/NarcoCalc

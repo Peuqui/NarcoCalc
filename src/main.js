@@ -10,6 +10,8 @@ Vue.use(VueI18n);
 Vue.use(FlagIcon);
 
 Vue.config.productionTip = false;
+// eslint-disable-next-line no-console
+console.info("NarcoCalc v" + process.env.VUE_APP_VERSION);
 Vue.use(VueRouter);
 
 const router = new VueRouter({
